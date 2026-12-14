@@ -1,12 +1,12 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Sculptures, Toys &amp; Applied Objects | Ron English Catalogue Raisonne</title>
-  <link rel="stylesheet" href="css/styles.css" />
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Sculptures, Toys &amp; Objects | Ron English Catalogue Raisonne</title>
+<link href="css/styles.css" rel="stylesheet"/>
+<style>
     :root{
       --muted:#4b5563;
     }
@@ -162,80 +162,9 @@
       font-size:.92rem;
     }
 
-/* Homepage section-card centering v5 - start */
-/*
-  Center the four landing cards on the Sculptures, Toys & Applied Objects homepage.
-  This targets only the homepage section cards by their link destinations.
-*/
 
-main a[href*="sculptures"],
-main a[href*="art-toys-and-editions"],
-main a[href*="custom-toys"],
-main a[href*="objects"] {
-  width: min(100%, 360px) !important;
-  max-width: 360px !important;
-  min-width: 0 !important;
-  justify-self: center !important;
-  align-self: start !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-  box-sizing: border-box !important;
-}
-
-/* Custom Toys used to be a centered wide card when there were only three cards. */
-main a[href*="custom-toys"] {
-  grid-column: auto !important;
-  justify-self: center !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-  width: min(100%, 360px) !important;
-  max-width: 360px !important;
-  flex: 0 1 360px !important;
-}
-
-/*
-  Common generated catalogue grid names.
-  The :has() selector limits these rules to the homepage grid that contains
-  the four section cards, instead of affecting every index page.
-*/
-.year-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-.section-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-.category-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-.portal-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-.card-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-.cards-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-.home-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-.landing-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-main section:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]) {
-  display: grid !important;
-  grid-template-columns: repeat(2, minmax(280px, 360px)) !important;
-  justify-content: center !important;
-  justify-items: center !important;
-  align-items: start !important;
-  gap: 1.5rem !important;
-  max-width: 820px !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-}
-
-/* On small screens, stack all cards neatly. */
-@media (max-width: 759px) {
-  .year-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-  .section-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-  .category-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-  .portal-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-  .card-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-  .cards-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-  .home-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-  .landing-grid:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]),
-  main section:has(a[href*="sculptures"]):has(a[href*="art-toys-and-editions"]):has(a[href*="custom-toys"]):has(a[href*="objects"]) {
-    grid-template-columns: minmax(260px, 360px) !important;
-    max-width: 420px !important;
-  }
-}
-/* Homepage section-card centering v5 - end */
 </style>
-  <link rel="icon" type="image/png" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/favicon.png">
+<link href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/favicon.png" rel="icon" type="image/png"/>
 <style id="shared-index-legal-footer-v1">
 /* BEGIN shared index legal footer v1 */
 
@@ -336,54 +265,59 @@ body .footer-pill:focus {
 
 /* END shared index legal footer v1 */
 </style>
-</head>
+<style id="r4-navigation-style">
+.r4-site-nav,.r4-sequence{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:7px;text-align:center;margin:12px auto;max-width:100%;padding:0 4px;box-sizing:border-box;}
+.r4-site-nav .nav-pill,.r4-sequence .nav-pill{display:inline-flex;align-items:center;justify-content:center;min-height:36px;max-width:100%;box-sizing:border-box;border:1px solid #dadde2;border-radius:99px;padding:6px 10px;font:400 14px/1.4 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#111;background:#fff;text-decoration:none;white-space:normal;overflow-wrap:anywhere;text-align:center;}
+.r4-site-nav .nav-pill:hover,.r4-sequence .nav-pill:hover,.r4-site-nav .nav-pill.is-active{background:#f3f4f6;}
+.r4-site-nav .nav-pill:focus-visible,.r4-sequence .nav-pill:focus-visible{outline:2px solid #2563eb;outline-offset:2px;}
+.r4-sequence{gap:10px;margin:20px auto 10px;}
+.r4-sequence .r4-parent{font-size:13px;}
+.r4-site-nav{margin:6px auto 12px;}
+.r4-sequence .nav-pill[hidden]{display:none!important;}
+.r4-detail-footer{border-top:1px solid #e2e4e8;color:#777;font:14px/1.6 system-ui,sans-serif;text-align:center;margin:24px auto 5px;padding:16px 0;}
 
+</style>
+<style id="r4r4-layout">
+.r4-standard-footer{display:block!important;box-sizing:border-box;clear:both;width:calc(100% - 24px);max-width:1100px;margin:30px auto 0!important;padding:16px 0 12px!important;border:0!important;border-top:1px solid #e5e7eb!important;text-align:center!important;color:#6b7280!important;font:14px/1.5 system-ui,sans-serif!important;background:transparent!important;}
+
+/* Preserve the established two-column, 360px sculpture gateway cards. */
+body .page-container main.gallery-wrap section.year-grid{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;align-items:stretch!important;gap:14px!important;max-width:734px!important;margin-left:auto!important;margin-right:auto!important;}
+body .page-container main.gallery-wrap section.year-grid>.year-card{flex:0 0 min(360px,calc((100% - 14px)/2))!important;width:min(360px,calc((100% - 14px)/2))!important;max-width:100%!important;min-width:0!important;margin:0!important;box-sizing:border-box!important;}
+@media(max-width:740px){body .page-container main.gallery-wrap section.year-grid{max-width:360px!important;}body .page-container main.gallery-wrap section.year-grid>.year-card{flex-basis:100%!important;width:100%!important;}}
+</style></head>
 <body class="decade-overview-page">
-  <div class="page-container">
-
-        <nav class="top-nav" aria-label="Site navigation">
-      <a class="nav-home nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/">Catalogue home</a>
-    </nav>
-
-    <header class="page-header">
-      <h1 class="page-title">Sculptures, Toys &amp; Applied Objects</h1>
-    </header>
-
-    <section class="intro-text" aria-label="Sculptures, Toys &amp; Applied Objects overview">
-      <p>A working catalogue section for documented Ron English sculptural works, art toys, toy editions, custom toy-based works, merchandise, and applied objects.</p>
-    </section>
-
+<div class="page-container">
+<nav aria-label="Site navigation" class="top-nav r4-site-nav">
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/">Catalogue home</a>
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-development/">Development Index</a>
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/search/">Search Catalogue</a>
+</nav>
+<header class="page-header">
+<h1 class="page-title">Sculptures, Toys &amp; Objects</h1>
+</header>
 <main class="gallery-wrap">
-      <section class="year-grid" role="list" aria-label="Sculptures, Toys &amp; Applied Objects links grid">
-        <a class="year-card searchable-card" href="sculptures/index.html" data-title="Sculptures">
-          <img src="images/Vinyl-Toys/BIGFOOT%20CHILD%20TOURIST%20(NFS)%20-%20Original%20Art%20-%20Trampt%20item%20921.jpg" alt="Sculptures by Ron English" loading="lazy" />
-          <div class="year-card-body"><h2 class="year-card-title">Sculptures</h2></div>
-        </a>
-        <a class="year-card searchable-card" href="toys/art-toys-and-editions/index.html" data-title="Art Toys &amp; Toy Editions">
-          <img src="images/Vinyl-Toys/Big%20Yang%20%26%20The%20Yang%20Bangers%20-%20Original%20-%20DESIGNER%20TOY.jpeg" alt="Art Toys &amp; Toy Editions by Ron English" loading="lazy" />
-          <div class="year-card-body"><h2 class="year-card-title">Art Toys &amp; Toy Editions</h2></div>
-        </a>
-        <a class="year-card searchable-card custom-toys-home-card custom-toys-home-card-centered" href="toys/custom-toys/index.html" data-title="Custom Toys" style="grid-column: 1 / -1; justify-self: center; margin-left: auto; margin-right: auto; max-width: 520px; width: min(100%, 520px);">
-          <img src="images/Vinyl-Toys/D&#39;oh!%20Boy%20-%20Traditional%20-%20Custom%20Toy%20-%20Trampt%20item%20868.jpg" alt="Custom Toys by Ron English" loading="lazy" />
-          <div class="year-card-body"><h2 class="year-card-title">Custom Toys</h2></div>
-        </a>
-        <a class="year-card searchable-card" href="objects/index.html" data-title="Merchandise &amp; Applied Objects">
-          <img src="images/Web-Documentation/Shocking%20Sunflower%20Grin%20Pink%20Lace%20Pin.jpg" alt="Merchandise &amp; Applied Objects by Ron English" loading="lazy" />
-          <div class="year-card-body"><h2 class="year-card-title">Merchandise &amp; Applied Objects</h2></div>
-        </a>
-      </section>
-    </main>
-    <footer class="page-footer">
-      <p>Published via GitHub Pages for long-term public access.</p>
-      <nav class="footer-pills" aria-label="Footer navigation">
-        <a class="footer-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/">Catalogue Home</a>
-
-      </nav>
-    </footer>
-
-  </div>
-
-  <script>
+<section aria-label="Sculptures, Toys &amp; Objects links grid" class="year-grid" role="list">
+<a class="year-card searchable-card" data-title="Sculptures" href="sculptures/index.html">
+<img alt="Sculptures by Ron English" loading="lazy" src="images/Vinyl-Toys/BIGFOOT%20CHILD%20TOURIST%20(NFS)%20-%20Original%20Art%20-%20Trampt%20item%20921.jpg"/>
+<div class="year-card-body"><h2 class="year-card-title">Sculptures</h2></div>
+</a>
+<a class="year-card searchable-card" data-title="Art Toys &amp; Toy Editions" href="toys/art-toys-and-editions/index.html">
+<img alt="Art Toys &amp; Toy Editions by Ron English" loading="lazy" src="images/Vinyl-Toys/Big%20Yang%20%26%20The%20Yang%20Bangers%20-%20Original%20-%20DESIGNER%20TOY.jpeg"/>
+<div class="year-card-body"><h2 class="year-card-title">Art Toys &amp; Toy Editions</h2></div>
+</a>
+<a class="year-card searchable-card custom-toys-home-card custom-toys-home-card-centered" data-title="Custom Toys" href="toys/custom-toys/index.html">
+<img alt="Custom Toys by Ron English" loading="lazy" src="images/Vinyl-Toys/D'oh!%20Boy%20-%20Traditional%20-%20Custom%20Toy%20-%20Trampt%20item%20868.jpg"/>
+<div class="year-card-body"><h2 class="year-card-title">Custom Toys</h2></div>
+</a>
+<a class="year-card searchable-card" data-title="Merchandise &amp; Objects" href="objects/index.html">
+<img alt="Merchandise &amp; Objects by Ron English" loading="lazy" src="images/Web-Documentation/Shocking%20Sunflower%20Grin%20Pink%20Lace%20Pin.jpg"/>
+<div class="year-card-body"><h2 class="year-card-title">Merchandise &amp; Objects</h2></div>
+</a>
+</section>
+</main>
+<footer class="r4-standard-footer">Published via GitHub Pages<br/>for long-term public access.</footer>
+</div>
+<script>
     (function(){
       var input = document.getElementById('catalogueSearch');
       if (!input) return;
@@ -399,6 +333,3 @@ body .footer-pill:focus {
   </script>
 </body>
 </html>
-
-
-
