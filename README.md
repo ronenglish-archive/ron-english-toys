@@ -13,7 +13,6 @@ Initial structure:
 - toys/designer-toys/index.html
 - toys/custom-toys/index.html
 - toys/sculptural-editions/index.html
-- toys/a-z/index.html
 - prints/index.html
 - original-art/index.html
 - review/index.html
@@ -25,6 +24,6 @@ Initial structure:
 
 Important workflow note:
 
-Do not dump all 1,000+ records onto the public landing page. Use category landing pages, an A-Z index, and generated individual item pages.
+Do not dump all 1,000+ records onto the public landing page. Use category landing pages and generated individual item pages. Maintain the alphabetical inventory privately.
 
 The .gitkeep files only exist so Git tracks empty folders before images/data are added.

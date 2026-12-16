@@ -25,52 +25,183 @@
 .year-grid>.year-card,.gallery-grid>*{flex:0 1 260px!important;width:260px!important;max-width:100%!important;min-width:0!important;margin:0!important;box-sizing:border-box!important;}
 @media(max-width:560px){.year-grid>.year-card,.gallery-grid>*{flex-basis:calc((100% - 12px)/2)!important;width:calc((100% - 12px)/2)!important;}.year-grid,.gallery-grid{gap:10px!important;}}
 .object-type-grid>.object-type-card{flex:0 1 250px;width:250px;max-width:100%;padding:0;overflow:hidden;text-decoration:none;color:inherit;}.object-type-card img,.r4-hero-pending{display:block;width:100%;height:180px;object-fit:contain;padding:8px;box-sizing:border-box;}.object-type-card h2{padding:8px;margin:0;font-weight:400;}.r4-hero-pending{display:flex;align-items:center;justify-content:center;background:#f6f7f8;color:#666;font-size:12px;}
-</style></head>
+</style><style id="toys-r6-shadow-free">*{box-shadow:none!important;text-shadow:none!important;}</style><style>
+    :root {
+      --border: #e5e7eb;
+      --muted: #4b5563;
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      color: #111;
+      background: #fff;
+    }
+
+    .site-header {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px 18px 22px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.5rem;
+      color: var(--muted);
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .site-header h1 {
+      margin: 0;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      text-align: center;
+    }
+
+    .top-nav,
+    .nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 20px auto 0;
+      text-align: center;
+    }
+
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 0.65rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: #fff;
+      color: #111;
+      text-decoration: none;
+      box-shadow:none;
+    }
+
+    .nav-pill:hover,
+    .nav-pill.is-active {
+      background: #f3f4f6;
+    }
+
+    .work-layout {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 18px 60px;
+    }
+
+    .hero-card {
+      max-width: 760px;
+      margin: 0 auto 1.5rem;
+      padding: 0.95rem;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: #fff;
+      overflow: hidden;
+      box-shadow:none;
+      text-align: center;
+    }
+
+    .hero-card img,
+    .work-hero {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      max-height: 760px;
+      height: auto;
+      object-fit: contain;
+      margin: 0 auto;
+      border-radius: 10px;
+    }
+
+    .work-meta {
+      display: block;
+      list-style: none !important;
+      max-width: 760px;
+      margin: 0 auto 1.5rem;
+      padding: 18px 20px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: #fff;
+      box-shadow:none;
+      text-align: center;
+    }
+
+    .work-meta li {
+      list-style: none !important;
+      margin: 0 0 0.45rem;
+      padding: 0 !important;
+      border: 0 !important;
+      text-align: center;
+      line-height: 1.45;
+    }
+
+    .work-meta li:last-child { margin-bottom: 0; }
+    .work-meta li::marker { content: ''; }
+
+    .back-link {
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .back-link a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 42px;
+      padding: 0.65rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: #111;
+      text-decoration: none;
+      background: #fff;
+    }
+
+    .back-link a:hover { background: #f9fafb; }
+  </style></head>
 <body>
-<header class="site-header compact">
+<header class="site-header">
 <nav aria-label="Site navigation" class="top-nav r4-site-nav">
 <a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/">Catalogue home</a>
 <a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-development/">Development Index</a>
 <a class="nav-pill" href="../index.html">Sculptures, Toys &amp; Objects</a>
-<a class="nav-pill r4-parent-top" href="../toys/a-z/index.html">A-Z Index</a>
+<a class="nav-pill r4-parent-top" href="../objects/prints-posters-collectibles/index.html">Prints, Posters &amp; Collectibles</a>
 <a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/search/">Search Catalogue</a>
 </nav>
-<p class="eyebrow">Art Print</p>
+
 <h1>Light Cult Crypto Club: Framed Bulb (Purple)</h1>
 </header>
-<main class="wrap">
-<section class="section-card item-page-grid">
-<div class="item-gallery">
-<figure class="item-figure">
+<main class="work-layout">
+<figure class="hero-card">
 <a href="../images/Vinyl-Toys/Light%20Cult%20Crypto%20Club%20Framed%20Bulb%20(Purple)%20-%20ART%20PRINT.jpeg" rel="noopener noreferrer" target="_blank">
-<img alt="Light Cult Crypto Club: Framed Bulb (Purple)" loading="lazy" src="../images/Vinyl-Toys/Light%20Cult%20Crypto%20Club%20Framed%20Bulb%20(Purple)%20-%20ART%20PRINT.jpeg"/>
+<img alt="Light Cult Crypto Club: Framed Bulb (Purple)" class="work-hero" loading="lazy" src="../images/Vinyl-Toys/Light%20Cult%20Crypto%20Club%20Framed%20Bulb%20(Purple)%20-%20ART%20PRINT.jpeg"/>
 </a>
-</figure>
-</div>
-<div>
-<h2>Record details</h2>
-<ul class="meta-list">
-<li><strong>Title:</strong> Light Cult Crypto Club: Framed Bulb (Purple)</li>
-<li><strong>Category:</strong> Art Print</li>
-<li><strong>Listed artist / creator:</strong> Ron English</li>
-<li><strong>Deep-page artist / creator:</strong> Ron English | Medium | UV print</li>
+</figure><ul class="work-meta">
+
+
+<li><strong>Artist / creator:</strong> Ron English</li>
+<li><strong>Source artist / creator:</strong> Ron English | Medium | UV print</li>
 <li><strong>Height:</strong> 11.50"</li>
 <li><strong>Width:</strong> 8.50"</li>
 <li><strong>Edition:</strong> 120</li>
-<li><strong>Trampt item #:</strong> 784</li>
-</ul>
-<div class="note-box">
-<strong>Working catalogue note:</strong> This page was generated from the Trampt spreadsheet and local image folder. Confirm object classification, edition details, dimensions, and source priority before treating the record as final catalogue data.
-      </div>
-<p class="back-link"><a href="https://www.trampt.com/item/light-cult-crypto-club-framed-bulb-purple-ron-english-uv-print-ctJLYZD1FVCxvO" rel="noopener noreferrer" target="_blank">Open Trampt source record</a></p>
-</div>
-</section>
-<nav aria-label="Previous and next in A-Z Index" class="r4-sequence">
-<a class="nav-pill r4-prev" href="light-cult-crypto-bulb-gid-820.html?gallery=toys%2Fa-z%2Findex.html">Previous</a>
-<a class="nav-pill r4-next" href="lightbulb-lightning-thinker-460.html?gallery=toys%2Fa-z%2Findex.html">Next</a>
+
+</ul><p class="back-link"><a href="https://www.trampt.com/item/light-cult-crypto-club-framed-bulb-purple-ron-english-uv-print-ctJLYZD1FVCxvO" rel="noopener noreferrer" target="_blank">Open Trampt source record</a></p>
+<nav aria-label="Previous and next in Prints, Posters &amp; Collectibles" class="r4-sequence">
+<a class="nav-pill r4-prev" href="last-supper-in-south-park-30.html?gallery=objects%2Fprints-posters-collectibles%2Findex.html">Previous</a>
+<a class="nav-pill r4-next" href="little-bigfoot-screen-print-652.html?gallery=objects%2Fprints-posters-collectibles%2Findex.html">Next</a>
 </nav>
 </main>
-<script id="r4-gallery-context">(()=>{const map={"toys/a-z/index.html":{"name":"A-Z Index","parent":"../toys/a-z/index.html","previous":"light-cult-crypto-bulb-gid-820.html?gallery=toys%2Fa-z%2Findex.html","next":"lightbulb-lightning-thinker-460.html?gallery=toys%2Fa-z%2Findex.html"}},def="toys/a-z/index.html",g=new URL(document.baseURI).searchParams.get("gallery"),v=Object.prototype.hasOwnProperty.call(map,g)?map[g]:map[def],n=document.querySelector(".r4-sequence");for(const [k,c] of [["previous",".r4-prev"],["next",".r4-next"]]){const a=n.querySelector(c);a.hidden=!v[k];if(v[k])a.setAttribute("href",v[k]);else a.removeAttribute("href");}const parentTop=document.querySelector(".r4-parent-top");if(parentTop){parentTop.setAttribute("href",v.parent);parentTop.textContent=v.name;}n.setAttribute("aria-label","Previous and next in "+v.name);})();</script>
+<script id="r4-gallery-context">(()=>{const map={"objects/prints-posters-collectibles/index.html":{"name":"Prints, Posters & Collectibles","parent":"../objects/prints-posters-collectibles/index.html","previous":"last-supper-in-south-park-30.html?gallery=objects%2Fprints-posters-collectibles%2Findex.html","next":"little-bigfoot-screen-print-652.html?gallery=objects%2Fprints-posters-collectibles%2Findex.html"}},def="objects/prints-posters-collectibles/index.html",g=new URL(document.baseURI).searchParams.get("gallery"),v=Object.prototype.hasOwnProperty.call(map,g)?map[g]:map[def],n=document.querySelector(".r4-sequence");for(const [k,c] of [["previous",".r4-prev"],["next",".r4-next"]]){const a=n.querySelector(c);a.hidden=!v[k];if(v[k])a.setAttribute("href",v[k]);else a.removeAttribute("href");}const parentTop=document.querySelector(".r4-parent-top");if(parentTop){parentTop.setAttribute("href",v.parent);parentTop.textContent=v.name;}n.setAttribute("aria-label","Previous and next in "+v.name);})();</script>
 <footer class="r4-standard-footer">Published via GitHub Pages<br/>for long-term public access.</footer>
 </body>
 </html>
