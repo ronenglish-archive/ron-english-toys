@@ -67,7 +67,7 @@
       background: #fff;
       color: #111;
       text-decoration: none;
-      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+      box-shadow:none;
     }
 
     .nav-pill:hover,
@@ -89,7 +89,7 @@
       border-radius: 16px;
       background: #fff;
       overflow: hidden;
-      box-shadow: var(--shadow);
+      box-shadow:none;
       text-align: center;
     }
 
@@ -114,7 +114,7 @@
       border: 1px solid var(--border);
       border-radius: 16px;
       background: #fff;
-      box-shadow: var(--shadow);
+      box-shadow:none;
       text-align: center;
     }
 
@@ -168,7 +168,7 @@
 .year-grid>.year-card,.gallery-grid>*{flex:0 1 260px!important;width:260px!important;max-width:100%!important;min-width:0!important;margin:0!important;box-sizing:border-box!important;}
 @media(max-width:560px){.year-grid>.year-card,.gallery-grid>*{flex-basis:calc((100% - 12px)/2)!important;width:calc((100% - 12px)/2)!important;}.year-grid,.gallery-grid{gap:10px!important;}}
 .object-type-grid>.object-type-card{flex:0 1 250px;width:250px;max-width:100%;padding:0;overflow:hidden;text-decoration:none;color:inherit;}.object-type-card img,.r4-hero-pending{display:block;width:100%;height:180px;object-fit:contain;padding:8px;box-sizing:border-box;}.object-type-card h2{padding:8px;margin:0;font-weight:400;}.r4-hero-pending{display:flex;align-items:center;justify-content:center;background:#f6f7f8;color:#666;font-size:12px;}
-</style></head>
+</style><style id="r6-no-shadows">*,*::before,*::after{box-shadow:none!important;text-shadow:none!important}</style></head>
 <body>
 <header class="site-header">
 <nav aria-label="Site navigation" class="top-nav r4-site-nav">
@@ -199,7 +199,7 @@
 <a class="nav-pill r4-next" hidden="" href="#">Next</a>
 </nav>
 </main>
-<script id="r4-gallery-context">(()=>{const map={"toys/a-z/index.html":{"name":"A-Z Index","parent":"../toys/a-z/index.html","previous":"cathy-cowgirl-gold-481.html?gallery=toys%2Fa-z%2Findex.html","next":"ceramic-donald-t-rich-grin-68.html?gallery=toys%2Fa-z%2Findex.html"},"toys/art-toys-and-editions/cathy-cowgirl/index.html":{"name":"Cathy Cowgirl","parent":"../toys/art-toys-and-editions/cathy-cowgirl/index.html","previous":"cathy-cowgirl-gold-481.html?gallery=toys%2Fart-toys-and-editions%2Fcathy-cowgirl%2Findex.html","next":null}},def="toys/art-toys-and-editions/cathy-cowgirl/index.html",g=new URL(document.baseURI).searchParams.get("gallery"),v=Object.prototype.hasOwnProperty.call(map,g)?map[g]:map[def],n=document.querySelector(".r4-sequence");for(const [k,c] of [["previous",".r4-prev"],["next",".r4-next"]]){const a=n.querySelector(c);a.hidden=!v[k];if(v[k])a.setAttribute("href",v[k]);else a.removeAttribute("href");}const parentTop=document.querySelector(".r4-parent-top");if(parentTop){parentTop.setAttribute("href",v.parent);parentTop.textContent=v.name;}n.setAttribute("aria-label","Previous and next in "+v.name);})();</script>
+<script id="r4-gallery-context">(()=>{const map={"toys/a-z/index.html":{"name":"A-Z Index","parent":"../toys/a-z/index.html","previous":"cathy-cowgirl-gold-481.html?gallery=toys%2Fa-z%2Findex.html","next":"cathy-cowgirl-pink-limited-edition-of-30-552.html?gallery=toys%2Fa-z%2Findex.html"},"toys/art-toys-and-editions/cathy-cowgirl/index.html":{"name":"Cathy Cowgirl","parent":"../toys/art-toys-and-editions/cathy-cowgirl/index.html","previous":"cathy-cowgirl-gold-481.html?gallery=toys%2Fart-toys-and-editions%2Fcathy-cowgirl%2Findex.html","next":null}},def="toys/art-toys-and-editions/cathy-cowgirl/index.html",g=new URL(document.baseURI).searchParams.get("gallery"),v=Object.prototype.hasOwnProperty.call(map,g)?map[g]:map[def],n=document.querySelector(".r4-sequence");for(const [k,c] of [["previous",".r4-prev"],["next",".r4-next"]]){const a=n.querySelector(c);a.hidden=!v[k];if(v[k])a.setAttribute("href",v[k]);else a.removeAttribute("href");}const parentTop=document.querySelector(".r4-parent-top");if(parentTop){parentTop.setAttribute("href",v.parent);parentTop.textContent=v.name;}n.setAttribute("aria-label","Previous and next in "+v.name);})();</script>
 <footer class="r4-standard-footer">Published via GitHub Pages<br/>for long-term public access.</footer>
 </body>
 </html>
