@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Elefanka - Ron English Catalogue Raisonné</title>
+<link href="../css/styles.css" rel="stylesheet"/>
+<style>
+    body {
+      background: #fff;
+      color: #111;
+    }
+
+    .site-header {
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .site-header h1 {
+      text-align: center;
+    }
+
+    .top-nav {
+      justify-content: center;
+      text-align: center;
+    }
+
+    .work-layout {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 18px 60px;
+    }
+
+    .hero-card,
+    .ancillary-gallery.documentation-grid .ancillary-figure {
+      margin: 0;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      background: #fff;
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+    }
+
+    .hero-card {
+      width: min(760px, 100%);
+      margin: 0 auto 1.5rem;
+      padding: 0.95rem;
+    }
+
+    .hero-card img,
+    .ancillary-gallery.documentation-grid .ancillary-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .hero-card .work-hero {
+      margin: 0 auto;
+      max-height: 760px;
+      object-fit: contain;
+    }
+
+    .work-meta,
+    ul.work-meta {
+      list-style: none !important;
+      width: min(760px, 100%);
+      margin: 0 auto 1.5rem;
+      padding: 1.15rem 1.35rem;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+      text-align: center;
+    }
+
+    .work-meta li,
+    ul.work-meta li {
+      list-style: none !important;
+      margin: 0.28rem 0;
+      padding: 0 !important;
+      border: 0 !important;
+      text-align: center;
+      line-height: 1.55;
+    }
+
+    .section-block {
+      width: min(920px, 100%);
+      margin: 0 auto 1.5rem;
+      padding: 1.2rem 1.35rem;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+      text-align: center;
+    }
+
+    .section-block h2 {
+      text-align: center;
+      margin-top: 0;
+    }
+
+    .section-block p {
+      max-width: 72ch;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+      line-height: 1.65;
+    }
+
+    .ancillary-gallery.documentation-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      align-items: start;
+      margin: 0.85rem auto 0;
+      max-width: 920px;
+    }
+
+    .ancillary-gallery.documentation-grid .ancillary-figure {
+      display: grid;
+      grid-template-columns: minmax(150px, 230px) 1fr;
+      align-items: center;
+    }
+
+    .ancillary-gallery.documentation-grid .ancillary-figure a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 150px;
+      padding: 0.85rem;
+      text-decoration: none;
+      border-right: 1px solid #e5e7eb;
+      background: #f9fafb;
+    }
+
+    .ancillary-gallery.documentation-grid .ancillary-figure img {
+      width: 100%;
+      max-width: 210px;
+      max-height: 170px;
+      object-fit: contain;
+      margin: 0 auto;
+    }
+
+    .ancillary-gallery.documentation-grid .ancillary-figure figcaption {
+      display: block;
+      margin: 0;
+      padding: 0.95rem 1.05rem;
+      font-size: 0.95rem;
+      line-height: 1.55;
+      text-align: left;
+      background: #fff;
+    }
+
+    .ancillary-gallery.documentation-grid .ancillary-figure figcaption a {
+      display: inline;
+      padding: 0;
+      min-height: 0;
+      border: 0;
+      background: transparent;
+      text-decoration: underline;
+    }
+
+    .card-title {
+      display: block;
+      margin-bottom: 0.35rem;
+      font-weight: 650;
+      line-height: 1.35;
+    }
+
+    .card-detail-text {
+      display: block;
+      margin-top: 0.35rem;
+    }
+
+    .card-source {
+      display: block;
+      margin-top: 0.55rem;
+      font-size: 0.86rem;
+      opacity: 0.86;
+      line-height: 1.45;
+    }
+
+    @media (max-width: 820px) {
+      .ancillary-gallery.documentation-grid .ancillary-figure {
+        grid-template-columns: 1fr;
+      }
+
+      .ancillary-gallery.documentation-grid .ancillary-figure a {
+        min-height: auto;
+        border-right: 0;
+        border-bottom: 1px solid #e5e7eb;
+      }
+
+      .ancillary-gallery.documentation-grid .ancillary-figure img {
+        max-width: 260px;
+        max-height: 190px;
+      }
+    }
+  
+    /* BEGIN SCULPTURE FINAL CLEANUP OVERRIDES */
+.site-header,
+    .site-header h1,
+    .top-nav,
+    .year-return-nav {
+      text-align: center;
+      justify-content: center;
+    }
+
+    .work-layout {
+      text-align: center;
+    }
+
+    .work-meta {
+      list-style: none !important;
+      padding: 1.15rem 1.35rem !important;
+      margin: 1.5rem auto 1.7rem !important;
+      max-width: 760px !important;
+      border: 1px solid rgba(0, 0, 0, 0.12) !important;
+      border-radius: 16px !important;
+      background: #fff !important;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08) !important;
+      text-align: center !important;
+    }
+
+    .work-meta li {
+      list-style: none !important;
+      margin: 0.24rem auto !important;
+      padding: 0 !important;
+      border: 0 !important;
+      border-top: 0 !important;
+      border-bottom: 0 !important;
+      text-align: center !important;
+      line-height: 1.45 !important;
+    }
+
+    .section-block,
+    .section-block h2,
+    .section-block > p,
+    .circulation-note {
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section-block > p {
+      max-width: 84ch;
+    }
+
+    .ancillary-gallery.documentation-grid .ancillary-figure figcaption,
+    .ancillary-gallery.documentation-grid .ancillary-figure figcaption * {
+      text-align: left;
+    }
+/* END SCULPTURE FINAL CLEANUP OVERRIDES */
+      /* BEGIN SCULPTURE FINAL CLEANUP */
+    .site-header {
+      text-align: center;
+    }
+
+    .site-header h1 {
+      text-align: center;
+    }
+
+    .top-nav {
+      justify-content: center;
+      text-align: center;
+    }
+
+    .work-layout {
+      max-width: 1100px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero-card {
+      max-width: 860px;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .hero-card .work-hero,
+    .work-hero {
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .work-meta {
+      display: block;
+      list-style: none;
+      max-width: 720px;
+      margin: 1.35rem auto 2rem;
+      padding: 1.15rem 1.35rem;
+      border: 1px solid rgba(0, 0, 0, 0.12);
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+      text-align: center;
+    }
+
+    .work-meta li {
+      display: block;
+      margin: 0.3rem auto;
+      padding: 0;
+      border: 0 !important;
+      text-align: center;
+      line-height: 1.45;
+    }
+
+    .work-meta li::marker {
+      content: "";
+    }
+
+    .section-block {
+      text-align: center;
+    }
+
+    .section-block h2,
+    .section-block h3 {
+      text-align: center;
+    }
+
+    .section-block > p,
+    .circulation-note {
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .ancillary-gallery.documentation-grid {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .ancillary-gallery.documentation-grid .ancillary-figure figcaption {
+      text-align: left;
+    }
+
+    .card-source,
+    .card-detail-text,
+    .card-title {
+      text-align: left;
+    }
+    /* END SCULPTURE FINAL CLEANUP */
+  
+    /* BEGIN THREE SECTION CLEANUP */
+.site-header,
+.site-header h1,
+.top-nav,
+.nav-pills {
+  text-align: center;
+  justify-content: center;
+}
+
+.work-layout {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.work-meta {
+  list-style: none !important;
+  max-width: 760px;
+  margin: 0 auto 1.5rem !important;
+  padding: 1.15rem 1.4rem !important;
+  text-align: center !important;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.work-meta li {
+  list-style: none !important;
+  border: 0 !important;
+  border-bottom: 0 !important;
+  padding: 0.18rem 0 !important;
+  margin: 0 !important;
+  text-align: center !important;
+}
+
+.section-block {
+  max-width: 920px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.section-block h2,
+.section-block p {
+  text-align: center;
+}
+
+.ancillary-gallery.documentation-grid .ancillary-figure figcaption,
+.ancillary-gallery.documentation-grid .ancillary-figure figcaption * {
+  text-align: left;
+}
+/* END THREE SECTION CLEANUP */
+  </style>
+<link href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/favicon.png" rel="icon" type="image/png"/>
+<style id="r4-navigation-style">
+.r4-site-nav,.r4-sequence{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:7px;text-align:center;margin:12px auto;max-width:100%;padding:0 4px;box-sizing:border-box;}
+.r4-site-nav .nav-pill,.r4-sequence .nav-pill{display:inline-flex;align-items:center;justify-content:center;min-height:36px;max-width:100%;box-sizing:border-box;border:1px solid #dadde2;border-radius:99px;padding:6px 10px;font:400 14px/1.4 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#111;background:#fff;text-decoration:none;white-space:normal;overflow-wrap:anywhere;text-align:center;}
+.r4-site-nav .nav-pill:hover,.r4-sequence .nav-pill:hover,.r4-site-nav .nav-pill.is-active{background:#f3f4f6;}
+.r4-site-nav .nav-pill:focus-visible,.r4-sequence .nav-pill:focus-visible{outline:2px solid #2563eb;outline-offset:2px;}
+.r4-sequence{gap:10px;margin:20px auto 10px;}
+.r4-sequence .r4-parent{font-size:13px;}
+.r4-site-nav{margin:6px auto 12px;}
+.r4-sequence .nav-pill[hidden]{display:none!important;}
+.r4-detail-footer{border-top:1px solid #e2e4e8;color:#777;font:14px/1.6 system-ui,sans-serif;text-align:center;margin:24px auto 5px;padding:16px 0;}
+
+</style>
+<style id="r4r3-layout">
+.r4-standard-footer{display:block!important;box-sizing:border-box;clear:both;width:calc(100% - 24px);max-width:1100px;margin:30px auto 0!important;padding:16px 0 12px!important;border:0!important;border-top:1px solid #e5e7eb!important;text-align:center!important;color:#6b7280!important;font:14px/1.5 system-ui,sans-serif!important;background:transparent!important;}
+.year-grid,.gallery-grid,.object-type-grid{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;align-items:stretch!important;gap:12px!important;max-width:900px;margin-left:auto!important;margin-right:auto!important;}
+.year-grid>.year-card,.gallery-grid>*{flex:0 1 260px!important;width:260px!important;max-width:100%!important;min-width:0!important;margin:0!important;box-sizing:border-box!important;}
+@media(max-width:560px){.year-grid>.year-card,.gallery-grid>*{flex-basis:calc((100% - 12px)/2)!important;width:calc((100% - 12px)/2)!important;}.year-grid,.gallery-grid{gap:10px!important;}}
+.object-type-grid>.object-type-card{flex:0 1 250px;width:250px;max-width:100%;padding:0;overflow:hidden;text-decoration:none;color:inherit;}.object-type-card img,.r4-hero-pending{display:block;width:100%;height:180px;object-fit:contain;padding:8px;box-sizing:border-box;}.object-type-card h2{padding:8px;margin:0;font-weight:400;}.r4-hero-pending{display:flex;align-items:center;justify-content:center;background:#f6f7f8;color:#666;font-size:12px;}
+</style><style id="toys-r6-shadow-free">*,*::before,*::after{box-shadow:none!important;text-shadow:none!important;}</style></head>
+<body>
+<header class="site-header">
+<nav aria-label="Site navigation" class="top-nav r4-site-nav">
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/">Catalogue home</a>
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-development/">Development Index</a>
+<a class="nav-pill" href="../index.html">Sculptures, Toys &amp; Objects</a>
+<a class="nav-pill r4-parent-top" href="../sculptures/index.html">Sculptures</a>
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/search/">Search Catalogue</a>
+</nav>
+<h1><em>Elefanka</em></h1>
+</header>
+<main class="work-layout"><figure class="hero-card"><img alt="Elefanka" class="work-hero" loading="lazy" src="../images/Web-Documentation/SugarCircus_RonEnglish_MINDstyle-11.jpg"/><figcaption style="text-align:center">Exhibition documentation, Sugar Circus</figcaption></figure><ul class="work-meta"><li><strong>Title:</strong> Elefanka</li><li><strong>Artist:</strong> Ron English</li><li><strong>Medium:</strong> Fiberglass</li></ul><section class="section-block"><h2>Exhibitions</h2><p><a href="https://ronenglish-archive.github.io/ron-english-exhibitions/exhibitions/solo/2020s-solo-shows/nest-qplex-sugar-circus-2021-22.html" rel="noopener noreferrer" target="_blank">Sugar Circus</a>, The Nest, Q Plex, Shenzhen, China, November 19, 2021 – January 1, 2022.</p></section><nav aria-label="Previous and next in Sculptures" class="r4-sequence"><a class="nav-pill r4-prev" href="dum-english-star-skull-astronaut.html?gallery=sculptures%2Findex.html">Previous</a><a class="nav-pill r4-next" href="european-camo-doe-197.html?gallery=sculptures%2Findex.html">Next</a></nav></main>
+<script id="r4-gallery-context">(()=>{const map={"sculptures/index.html":{"name":"Sculptures","parent":"../sculptures/index.html","previous":"dum-english-star-skull-astronaut.html?gallery=sculptures%2Findex.html","next":"european-camo-doe-197.html?gallery=sculptures%2Findex.html"}},def="sculptures/index.html",g=new URL(document.baseURI).searchParams.get("gallery"),v=Object.prototype.hasOwnProperty.call(map,g)?map[g]:map[def],n=document.querySelector(".r4-sequence");for(const [k,c] of [["previous",".r4-prev"],["next",".r4-next"]]){const a=n.querySelector(c);a.hidden=!v[k];if(v[k])a.setAttribute("href",v[k]);else a.removeAttribute("href");}const parentTop=document.querySelector(".r4-parent-top");if(parentTop){parentTop.setAttribute("href",v.parent);parentTop.textContent=v.name;}n.setAttribute("aria-label","Previous and next in "+v.name);})();</script>
+<footer class="r4-standard-footer">Published via GitHub Pages<br/>for long-term public access.</footer>
+</body>
+</html>
