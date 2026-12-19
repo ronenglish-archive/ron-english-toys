@@ -168,7 +168,28 @@
 .year-grid>.year-card,.gallery-grid>*{flex:0 1 260px!important;width:260px!important;max-width:100%!important;min-width:0!important;margin:0!important;box-sizing:border-box!important;}
 @media(max-width:560px){.year-grid>.year-card,.gallery-grid>*{flex-basis:calc((100% - 12px)/2)!important;width:calc((100% - 12px)/2)!important;}.year-grid,.gallery-grid{gap:10px!important;}}
 .object-type-grid>.object-type-card{flex:0 1 250px;width:250px;max-width:100%;padding:0;overflow:hidden;text-decoration:none;color:inherit;}.object-type-card img,.r4-hero-pending{display:block;width:100%;height:180px;object-fit:contain;padding:8px;box-sizing:border-box;}.object-type-card h2{padding:8px;margin:0;font-weight:400;}.r4-hero-pending{display:flex;align-items:center;justify-content:center;background:#f6f7f8;color:#666;font-size:12px;}
-</style><style id="r6-no-shadows">*,*::before,*::after{box-shadow:none!important;text-shadow:none!important}</style></head>
+</style><style id="r6-no-shadows">*,*::before,*::after{box-shadow:none!important;text-shadow:none!important}</style><style id="sculpture-panel-alignment">
+/* Shared border-box width for this sculpture's artwork, metadata and content panels. */
+main.work-layout > .hero-card,
+main.work-layout > .work-meta,
+main.work-layout > .section-block,
+main.work-layout > .sculpture-variant-group > .hero-card,
+main.work-layout > .sculpture-variant-group > .work-meta {
+  box-sizing: border-box; width: 100% !important; max-width: 760px !important;
+  min-width: 0; margin: 0 auto 1.5rem !important; text-align: center !important;
+}
+main.work-layout > .section-block {
+  padding: 1.2rem 1.35rem; border: 1px solid #e5e7eb;
+  border-radius: 16px; background: #fff; box-shadow: none;
+}
+main.work-layout > .section-block > h2,
+main.work-layout > .section-block > p,
+main.work-layout > .sculpture-variant-group > h2 {
+  text-align: center !important; margin-left: auto; margin-right: auto;
+}
+main.work-layout > .section-block > h2 { margin-top: 0; }
+main.work-layout > .sculpture-variant-group { width: 100%; margin: 0 auto 1.5rem; }
+</style></head>
 <body>
 <header class="site-header">
 <nav aria-label="Site navigation" class="top-nav r4-site-nav">
@@ -189,29 +210,20 @@
 <img alt="Electric Strawberry Charlie Grin (+NFT)" class="work-hero" loading="lazy" src="../images/Vinyl-Toys/48 Electric Strawberry Charlie Grin (+NFT) - DESIGNER TOY.jpeg"/>
 </a>
 <figcaption style="margin:10px auto 0;font:400 18px Georgia,serif">Electric Strawberry Charlie Grin (+NFT)</figcaption></figure>
-<ul class="work-meta">
-<li><strong>Title:</strong> 48" Electric Strawberry Charlie Grin (+NFT)</li>
-<li><strong>Release date:</strong> Date not yet recorded</li>
-<li><strong>Dimensions:</strong> 48 inches high</li>
-<li><strong>Edition:</strong> 9</li>
-</ul>
+
 <figure class="hero-card">
 <a href="../images/Vinyl-Toys/48 Lightning Zest Charlie Grin (+NFT) - DESIGNER TOY.jpeg" rel="noopener noreferrer" target="_blank">
 <img alt="Lightning Zest Charlie Grin (+NFT)" class="work-hero" loading="lazy" src="../images/Vinyl-Toys/48 Lightning Zest Charlie Grin (+NFT) - DESIGNER TOY.jpeg"/>
 </a>
 <figcaption style="margin:10px auto 0;font:400 18px Georgia,serif">Lightning Zest Charlie Grin (+NFT)</figcaption></figure>
-<ul class="work-meta">
-<li><strong>Title:</strong> 48" Lightning Zest Charlie Grin (+NFT)</li>
-<li><strong>Release date:</strong> Date not yet recorded</li>
-<li><strong>Dimensions:</strong> 48 inches high</li>
-<li><strong>Edition:</strong> 9</li>
-</ul>
+
+<ul class="work-meta"><li><strong>Title:</strong> Charlie Grin (+NFT)</li><li><strong>Dimensions:</strong> 48 inches high</li><li><strong>Edition:</strong> 9 per colorway</li></ul>
 <nav aria-label="Previous and next in Sculptures" class="r4-sequence">
 <a class="nav-pill r4-prev" hidden="">Previous</a>
-<a class="nav-pill r4-next" href="48-black-charlie-grin-486.html?gallery=sculptures%2Findex.html">Next</a>
+<a class="nav-pill r4-next" href="charlie-grin-black-and-yellow-sculptures.html?gallery=sculptures%2Findex.html">Next</a>
 </nav>
 </main>
-<script id="r4-gallery-context">(()=>{const map={"sculptures/index.html":{"name":"Sculptures","parent":"../sculptures/index.html","previous":null,"next":"48-black-charlie-grin-486.html?gallery=sculptures%2Findex.html"}},def="sculptures/index.html",g=new URL(document.baseURI).searchParams.get("gallery"),v=Object.prototype.hasOwnProperty.call(map,g)?map[g]:map[def],n=document.querySelector(".r4-sequence");for(const [k,c] of [["previous",".r4-prev"],["next",".r4-next"]]){const a=n.querySelector(c);a.hidden=!v[k];if(v[k])a.setAttribute("href",v[k]);else a.removeAttribute("href");}const parentTop=document.querySelector(".r4-parent-top");if(parentTop){parentTop.setAttribute("href",v.parent);parentTop.textContent=v.name;}n.setAttribute("aria-label","Previous and next in "+v.name);})();</script>
+<script id="r4-gallery-context">(()=>{const map={"sculptures/index.html":{"name":"Sculptures","parent":"../sculptures/index.html","previous":null,"next":"charlie-grin-black-and-yellow-sculptures.html?gallery=sculptures%2Findex.html"}},def="sculptures/index.html",g=new URL(document.baseURI).searchParams.get("gallery"),v=Object.prototype.hasOwnProperty.call(map,g)?map[g]:map[def],n=document.querySelector(".r4-sequence");for(const [k,c] of [["previous",".r4-prev"],["next",".r4-next"]]){const a=n.querySelector(c);a.hidden=!v[k];if(v[k])a.setAttribute("href",v[k]);else a.removeAttribute("href");}const parentTop=document.querySelector(".r4-parent-top");if(parentTop){parentTop.setAttribute("href",v.parent);parentTop.textContent=v.name;}n.setAttribute("aria-label","Previous and next in "+v.name);})();</script>
 <footer class="r4-standard-footer">Published via GitHub Pages<br/>for long-term public access.</footer>
 </body>
 </html>
