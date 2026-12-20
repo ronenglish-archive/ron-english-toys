@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Waylone Wolf Mini - Ron English Catalogue Raisonne</title>
+<link href="../css/styles.css" rel="stylesheet"/>
+<style>
+    :root {
+      --border: #e5e7eb;
+      --muted: #4b5563;
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      color: #111;
+      background: #fff;
+    }
+
+    .site-header {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px 18px 22px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.5rem;
+      color: var(--muted);
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .site-header h1 {
+      margin: 0;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      text-align: center;
+    }
+
+    .top-nav,
+    .nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 20px auto 0;
+      text-align: center;
+    }
+
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 0.65rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: #fff;
+      color: #111;
+      text-decoration: none;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .nav-pill:hover,
+    .nav-pill.is-active {
+      background: #f3f4f6;
+    }
+
+    .work-layout {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 18px 60px;
+    }
+
+    .hero-card {
+      max-width: 760px;
+      margin: 0 auto 1.5rem;
+      padding: 0.95rem;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: #fff;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .hero-card img,
+    .work-hero {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      max-height: 760px;
+      height: auto;
+      object-fit: contain;
+      margin: 0 auto;
+      border-radius: 10px;
+    }
+
+    .work-meta {
+      display: block;
+      list-style: none !important;
+      max-width: 760px;
+      margin: 0 auto 1.5rem;
+      padding: 18px 20px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .work-meta li {
+      list-style: none !important;
+      margin: 0 0 0.45rem;
+      padding: 0 !important;
+      border: 0 !important;
+      text-align: center;
+      line-height: 1.45;
+    }
+
+    .work-meta li:last-child { margin-bottom: 0; }
+    .work-meta li::marker { content: ''; }
+
+    .back-link {
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .back-link a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 42px;
+      padding: 0.65rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: #111;
+      text-decoration: none;
+      background: #fff;
+    }
+
+    .back-link a:hover { background: #f9fafb; }
+  </style> <link href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/favicon.png" rel="icon" type="image/png"/>
+<style id="r4-navigation-style">
+.r4-site-nav,.r4-sequence{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:7px;text-align:center;margin:12px auto;max-width:100%;padding:0 4px;box-sizing:border-box;}
+.r4-site-nav .nav-pill,.r4-sequence .nav-pill{display:inline-flex;align-items:center;justify-content:center;min-height:36px;max-width:100%;box-sizing:border-box;border:1px solid #dadde2;border-radius:99px;padding:6px 10px;font:400 14px/1.4 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#111;background:#fff;text-decoration:none;white-space:normal;overflow-wrap:anywhere;text-align:center;}
+.r4-site-nav .nav-pill:hover,.r4-sequence .nav-pill:hover,.r4-site-nav .nav-pill.is-active{background:#f3f4f6;}
+.r4-site-nav .nav-pill:focus-visible,.r4-sequence .nav-pill:focus-visible{outline:2px solid #2563eb;outline-offset:2px;}
+.r4-sequence{gap:10px;margin:20px auto 10px;}
+.r4-sequence .r4-parent{font-size:13px;}
+.r4-site-nav{margin:6px auto 12px;}
+.r4-sequence .nav-pill[hidden]{display:none!important;}
+.r4-detail-footer{border-top:1px solid #e2e4e8;color:#777;font:14px/1.6 system-ui,sans-serif;text-align:center;margin:24px auto 5px;padding:16px 0;}
+
+</style>
+<style id="r4r3-layout">
+.r4-standard-footer{display:block!important;box-sizing:border-box;clear:both;width:calc(100% - 24px);max-width:1100px;margin:30px auto 0!important;padding:16px 0 12px!important;border:0!important;border-top:1px solid #e5e7eb!important;text-align:center!important;color:#6b7280!important;font:14px/1.5 system-ui,sans-serif!important;background:transparent!important;}
+.year-grid,.gallery-grid,.object-type-grid{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;align-items:stretch!important;gap:12px!important;max-width:900px;margin-left:auto!important;margin-right:auto!important;}
+.year-grid>.year-card,.gallery-grid>*{flex:0 1 260px!important;width:260px!important;max-width:100%!important;min-width:0!important;margin:0!important;box-sizing:border-box!important;}
+@media(max-width:560px){.year-grid>.year-card,.gallery-grid>*{flex-basis:calc((100% - 12px)/2)!important;width:calc((100% - 12px)/2)!important;}.year-grid,.gallery-grid{gap:10px!important;}}
+.object-type-grid>.object-type-card{flex:0 1 250px;width:250px;max-width:100%;padding:0;overflow:hidden;text-decoration:none;color:inherit;}.object-type-card img,.r4-hero-pending{display:block;width:100%;height:180px;object-fit:contain;padding:8px;box-sizing:border-box;}.object-type-card h2{padding:8px;margin:0;font-weight:400;}.r4-hero-pending{display:flex;align-items:center;justify-content:center;background:#f6f7f8;color:#666;font-size:12px;}
+</style><style id="toys-r6-shadow-free">*,*::before,*::after{box-shadow:none!important;text-shadow:none!important;}</style></head>
+<body>
+<header class="site-header">
+<nav aria-label="Site navigation" class="top-nav r4-site-nav">
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/">Catalogue home</a>
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-development/">Development Index</a>
+<a class="nav-pill" href="../index.html">Sculptures, Toys &amp; Objects</a>
+<a class="nav-pill r4-parent-top" href="../toys/art-toys-and-editions/delusionville-mini-figures/index.html">Delusionville Mini Figures</a>
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/search/">Search Catalogue</a>
+</nav>
+<h1>Waylone Wolf Mini</h1>
+</header>
+<main class="work-layout">
+<figure class="hero-card">
+<a href="../../ron-english-sketches-and-drawings-8/mini%20waylone.jpg" rel="noopener noreferrer" target="_blank"><img alt="Waylone Wolf Mini" class="work-hero" loading="lazy" src="../../ron-english-sketches-and-drawings-8/mini%20waylone.jpg"/></a>
+</figure>
+<ul class="work-meta">
+<li><strong>Title:</strong> Waylone Wolf Mini</li>
+<li><strong>Manufacturer / maker:</strong> Pop Life / SFBI</li>
+<li><strong>Platform:</strong> Delusionville Mini Figures</li>
+<li><strong>Release date:</strong> 2019</li>
+<li><strong>Medium:</strong> Vinyl</li>
+<li><strong>Height:</strong> Approximately 4 inches</li>
+<li><strong>Original retail price:</strong> $12 per blind box</li>
+<li><strong>Notes:</strong> Part of the 2019 Delusionville blind-box mini-figure series; individual production quantities not established.</li>
+<li><strong>Documentation:</strong> <a href="https://www.spankystokes.com/2019/07/dellusionville-minis-by-ron-english-x.html" target="_blank" rel="noopener noreferrer">2019 release announcement</a> · <a href="https://www.toronto-collective.com/products/ron-english-delusionville-blind-box" target="_blank" rel="noopener noreferrer">Series reference</a> · <a href="https://therabbbits.com/new-gallery" target="_blank" rel="noopener noreferrer">Character names</a></li>
+</ul>
+<nav aria-label="Previous and next in Delusionville Mini Figures" class="r4-sequence">
+<a class="nav-pill r4-prev" href="delusionville-mini-falla-sheep.html?gallery=toys%2Fart-toys-and-editions%2Fdelusionville-mini-figures%2Findex.html">Previous</a>
+<a class="nav-pill r4-next" href="delusionville-mini-suds-squirrel.html?gallery=toys%2Fart-toys-and-editions%2Fdelusionville-mini-figures%2Findex.html">Next</a>
+</nav>
+</main>
+<script id="r4-gallery-context">(()=>{const map={"toys/art-toys-and-editions/delusionville-mini-figures/index.html":{"name":"Delusionville Mini Figures","parent":"../toys/art-toys-and-editions/delusionville-mini-figures/index.html","previous":"delusionville-mini-falla-sheep.html?gallery=toys%2Fart-toys-and-editions%2Fdelusionville-mini-figures%2Findex.html","next":"delusionville-mini-suds-squirrel.html?gallery=toys%2Fart-toys-and-editions%2Fdelusionville-mini-figures%2Findex.html"}},def="toys/art-toys-and-editions/delusionville-mini-figures/index.html",g=new URL(document.baseURI).searchParams.get("gallery"),v=Object.prototype.hasOwnProperty.call(map,g)?map[g]:map[def],n=document.querySelector(".r4-sequence");for(const [k,c] of [["previous",".r4-prev"],["next",".r4-next"]]){const a=n.querySelector(c);a.hidden=!v[k];if(v[k])a.setAttribute("href",v[k]);else a.removeAttribute("href");}const parentTop=document.querySelector(".r4-parent-top");if(parentTop){parentTop.setAttribute("href",v.parent);parentTop.textContent=v.name;}n.setAttribute("aria-label","Previous and next in "+v.name);})();</script>
+<footer class="r4-standard-footer">Published via GitHub Pages<br/>for long-term public access.</footer>
+</body>
+</html>
