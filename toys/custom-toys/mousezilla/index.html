@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Mousezilla | Ron English Catalogue Raisonne</title>
+<link href="../../../css/styles.css" rel="stylesheet"/>
+<style>
+    :root{
+      --muted:#4b5563;
+    }
+
+    *{ box-sizing:border-box; }
+
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+      color:#111;
+      background:#fff;
+    }
+
+    .page-container{
+      max-width:1100px;
+      margin:0 auto;
+      padding:28px 18px 60px;
+      box-sizing:border-box;
+    }
+
+    .top-nav{
+      margin-top:22px;
+      margin-bottom:22px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+    }
+
+    .nav-pills{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      justify-content:center;
+    }
+
+    .page-header{
+      max-width:1100px;
+      margin:0;
+      padding:0;
+      text-align:center;
+    }
+
+    .page-title{
+      margin:0 0 10px;
+      font-size:clamp(2rem,4vw,3rem);
+      letter-spacing:-.02em;
+      line-height:1.05;
+      text-align:center;
+    }
+
+    .intro-text{
+      max-width:900px;
+      margin:0 auto 28px;
+      padding:0;
+      line-height:1.6;
+      text-align:center;
+    }
+
+    .intro-text p{
+      margin:0 0 14px;
+      max-width:none;
+      width:100%;
+      color:var(--muted);
+      font-size:18px;
+      text-align:center;
+    }
+
+    .catalogue-search{
+      max-width:640px;
+      margin:0 auto 24px;
+      text-align:center;
+    }
+
+    .catalogue-search label{
+      display:block;
+      margin:0 0 8px;
+      font-size:.9rem;
+      color:var(--muted);
+    }
+
+    .catalogue-search input{
+      width:100%;
+      min-height:46px;
+      border:1px solid rgba(0,0,0,0.14);
+      border-radius:999px;
+      padding:0 18px;
+      font-size:1rem;
+      text-align:center;
+      background:#fff;
+      color:#111;
+      box-shadow:0 6px 18px rgba(0,0,0,0.06);
+    }
+
+    .year-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+      gap:18px;
+      justify-items:center;
+      align-items:stretch;
+      margin-top:26px;
+    }
+
+    .year-card{
+      display:flex;
+      flex-direction:column;
+      width:100%;
+      max-width:260px;
+      text-decoration:none;
+      border-radius:14px;
+      overflow:hidden;
+      border:1px solid rgba(0,0,0,0.12);
+      background:rgba(255,255,255,0.98);
+      box-shadow:0 6px 18px rgba(0,0,0,0.08);
+      transition:transform 120ms ease, box-shadow 120ms ease;
+      color:inherit;
+    }
+
+    .year-card:hover{
+      transform:translateY(-2px);
+      box-shadow:0 10px 26px rgba(0,0,0,0.12);
+    }
+
+    .year-card img{
+      display:block;
+      width:100%;
+      height:230px;
+      object-fit:contain;
+      background:#f3f4f6;
+      padding:8px;
+    }
+
+    .year-card-body{
+      padding:12px 14px 14px;
+      text-align:center;
+    }
+
+    .year-grid .year-card .year-card-title{
+      display:block;
+      width:100%;
+      text-align:center !important;
+      margin:0 auto;
+      font-size:1.05rem;
+      line-height:1.2;
+    }
+
+    .site-footer{
+      margin-top:42px;
+      text-align:center;
+      color:var(--muted);
+      font-size:.92rem;
+    }
+  /* BEGIN TOY INDEX CLEANUP OVERRIDES */
+/* BEGIN TOY INDEX CLEANUP OVERRIDES */
+.site-header,
+.page-header {
+  text-align: center;
+}
+
+.top-nav,
+.nav-pills {
+  justify-content: center;
+  text-align: center;
+}
+
+.page-title,
+.site-header h1,
+.page-header h1 {
+  text-align: center;
+}
+
+.intro-text,
+.site-intro,
+.section-intro {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.search-wrap,
+.search-panel,
+.filter-panel {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.gallery-grid,
+.item-grid,
+.year-grid {
+  justify-items: center;
+}
+
+.gallery-item .entry-body,
+.item-card .entry-body,
+.year-card-body,
+.card-body {
+  text-align: center;
+}
+
+.gallery-item .entry-body p,
+.item-card .entry-body p,
+.card-body p,
+.work-note,
+.work-subtitle,
+.item-meta,
+.card-meta {
+  display: none !important;
+}
+
+.work-title,
+.item-title,
+.card-title,
+.year-card-title,
+.gallery-item .entry-body h2,
+.gallery-item .entry-body h3,
+.item-card .entry-body h2,
+.item-card .entry-body h3 {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center !important;
+}
+/* END TOY INDEX CLEANUP OVERRIDES */
+/* END TOY INDEX CLEANUP OVERRIDES */
+  </style>
+<link href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/favicon.png" rel="icon" type="image/png"/>
+<style id="r4-navigation-style">
+.r4-site-nav,.r4-sequence{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:7px;text-align:center;margin:12px auto;max-width:100%;padding:0 4px;box-sizing:border-box;}
+.r4-site-nav .nav-pill,.r4-sequence .nav-pill{display:inline-flex;align-items:center;justify-content:center;min-height:36px;max-width:100%;box-sizing:border-box;border:1px solid #dadde2;border-radius:99px;padding:6px 10px;font:400 14px/1.4 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#111;background:#fff;text-decoration:none;white-space:normal;overflow-wrap:anywhere;text-align:center;}
+.r4-site-nav .nav-pill:hover,.r4-sequence .nav-pill:hover,.r4-site-nav .nav-pill.is-active{background:#f3f4f6;}
+.r4-site-nav .nav-pill:focus-visible,.r4-sequence .nav-pill:focus-visible{outline:2px solid #2563eb;outline-offset:2px;}
+.r4-sequence{gap:10px;margin:20px auto 10px;}
+.r4-sequence .r4-parent{font-size:13px;}
+.r4-site-nav{margin:6px auto 12px;}
+.r4-sequence .nav-pill[hidden]{display:none!important;}
+.r4-detail-footer{border-top:1px solid #e2e4e8;color:#777;font:14px/1.6 system-ui,sans-serif;text-align:center;margin:24px auto 5px;padding:16px 0;}
+
+</style>
+<style id="r4r4-layout">
+.r4-standard-footer{display:block!important;box-sizing:border-box;clear:both;width:calc(100% - 24px);max-width:1100px;margin:30px auto 0!important;padding:16px 0 12px!important;border:0!important;border-top:1px solid #e5e7eb!important;text-align:center!important;color:#6b7280!important;font:14px/1.5 system-ui,sans-serif!important;background:transparent!important;}
+
+/* Compact toy galleries: restore original responsive card widths, center each row without distributing spare space. */
+body .page-container main.gallery-wrap section.year-grid{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;align-items:stretch!important;gap:12px!important;max-width:1064px!important;margin-left:auto!important;margin-right:auto!important;}
+body .page-container main.gallery-wrap section.year-grid>.year-card{flex:0 0 min(260px,calc((100% - 36px)/4))!important;width:min(260px,calc((100% - 36px)/4))!important;max-width:100%!important;min-width:0!important;margin:0!important;box-sizing:border-box!important;}
+@media(max-width:959px){body .page-container main.gallery-wrap section.year-grid>.year-card{flex-basis:min(260px,calc((100% - 24px)/3))!important;width:min(260px,calc((100% - 24px)/3))!important;}}
+@media(max-width:719px){body .page-container main.gallery-wrap section.year-grid>.year-card{flex-basis:min(260px,calc((100% - 12px)/2))!important;width:min(260px,calc((100% - 12px)/2))!important;}}
+@media(max-width:499px){body .page-container main.gallery-wrap section.year-grid>.year-card{flex-basis:min(260px,100%)!important;width:min(260px,100%)!important;}}
+</style></head>
+<body class="decade-overview-page">
+<div class="page-container">
+<nav aria-label="Site navigation" class="top-nav r4-site-nav">
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/">Catalogue home</a>
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-development/">Development Index</a>
+<a class="nav-pill" href="../../../index.html">Sculptures, Toys &amp; Objects</a>
+<a class="nav-pill" href="../index.html">Custom Toys</a>
+<a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/search/">Search Catalogue</a>
+</nav>
+<header class="page-header">
+<h1 class="page-title">Mousezilla</h1>
+</header>
+<main class="gallery-wrap">
+<section aria-label="Mousezilla links grid" class="year-grid" role="list">
+<a class="year-card searchable-card" data-title="Mini Fortune Catzilla - Micro-run" href="../../../items/mini-fortune-catzilla-micro-run.html">
+<img alt="Mini Fortune Catzilla - Micro-run by Ron English" loading="lazy" src="../../../../ron-english-sketches-and-drawings-8/Mini%20Fortune%20Catzilla.jpg"/>
+<div class="year-card-body"><h2 class="year-card-title">Mini Fortune Catzilla - Micro-run</h2></div>
+</a>
+<a class="year-card searchable-card" data-title="Mousezilla - Leopard (Brown)" href="../../../items/mousezilla-leopard-brown.html">
+<img alt="Mousezilla - Leopard (Brown) by Ron English" loading="lazy" src="../../../../ron-english-sketches-and-drawings-8/mzleopard.jpg"/>
+<div class="year-card-body"><h2 class="year-card-title">Mousezilla - Leopard (Brown)</h2></div>
+</a>
+<a class="year-card searchable-card" data-title="Mousezilla - Fortune Cat BL GID" href="../../../items/mousezilla-fortune-cat-bl-gid.html">
+<img alt="Mousezilla - Fortune Cat BL GID by Ron English" loading="lazy" src="../../../../ron-english-sketches-and-drawings-8/Fortune%20Cat%20BL%20GID.jpg"/>
+<div class="year-card-body"><h2 class="year-card-title">Mousezilla - Fortune Cat BL GID</h2></div>
+</a>
+<a class="year-card searchable-card" data-title="Franken Mousezilla" href="../../../items/mousezilla-franken.html">
+<img alt="Franken Mousezilla by Ron English" loading="lazy" src="../../../../ron-english-sketches-and-drawings-8/frankenmz.jpg"/>
+<div class="year-card-body"><h2 class="year-card-title">Franken Mousezilla</h2></div>
+</a>
+<a class="year-card searchable-card" data-title="Bat Mousezilla" href="../../../items/mousezilla-bat.html">
+<img alt="Bat Mousezilla by Ron English" loading="lazy" src="../../../../ron-english-sketches-and-drawings-8/batmz.jpg"/>
+<div class="year-card-body"><h2 class="year-card-title">Bat Mousezilla</h2></div>
+</a>
+</section>
+</main>
+<footer class="r4-standard-footer">Published via GitHub Pages<br/>for long-term public access.</footer>
+</div>
+<script id="r4-gallery-origin">(()=>{const g="toys/custom-toys/mousezilla/index.html",links=new Set(["../../../items/mini-fortune-catzilla-micro-run.html","../../../items/mousezilla-leopard-brown.html","../../../items/mousezilla-fortune-cat-bl-gid.html","../../../items/mousezilla-franken.html","../../../items/mousezilla-bat.html"]);for(const a of document.querySelectorAll("main a[href], .gallery-wrap a[href], .gallery-grid a[href]")){const h=a.getAttribute("href");if(links.has(h)){const u=new URL(h,document.baseURI);u.searchParams.set("gallery",g);a.href=u.href;}}})();</script>
+</body>
+</html>
