@@ -1,27 +1,154 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<title>Disguisedzilla - Ron English Toys</title>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>Disguisedzilla - Ron English Catalogue Raisonne</title>
+<link href="../css/styles.css" rel="stylesheet">
 <style>
-    body{margin:0;background:#fffaf4;color:#151515;font-family:Georgia,'Times New Roman',serif}
-    .site-header{text-align:center;padding:34px 20px 16px}
-    .site-title{margin:0;font-size:clamp(1.8rem,4vw,3rem)}
-    .nav-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px}
-    .nav-pills a{text-decoration:none;border:1px solid #e8e1d8;background:#fff;border-radius:999px;padding:8px 14px}
-    main{width:min(1120px,calc(100% - 32px));margin:0 auto 56px}
-    .work-layout{display:grid;grid-template-columns:minmax(260px,520px) minmax(260px,1fr);gap:34px;align-items:start}
-    .hero-card,.meta-card,.section-card{background:#fff;border:1px solid #e8e1d8;border-radius:22px;box-shadow:0 18px 45px rgba(0,0,0,.06)}
-    .hero-card{padding:18px;text-align:center}.hero-card img{width:100%;max-height:660px;object-fit:contain;border-radius:16px}
-    .meta-card{padding:28px;text-align:center}.meta-card h1{margin:0 0 18px;font-size:clamp(1.8rem,4vw,3.2rem);font-weight:400}
-    .meta-list{display:grid;gap:12px;margin-top:20px}.meta-list div{display:grid;gap:4px}
-    .meta-list span{color:#6f6f6f;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em}.meta-list strong{font-weight:400}
-    .section-card{margin-top:28px;padding:24px}.section-card h2{margin:0 0 10px;font-weight:400}.section-card p{margin:0;color:#6f6f6f;line-height:1.6}
-    @media(max-width:760px){.work-layout{grid-template-columns:1fr}}
-  </style>
-<link href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/favicon.png" rel="icon" type="image/png"/>
+    :root {
+      --border: #e5e7eb;
+      --muted: #4b5563;
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      color: #111;
+      background: #fff;
+    }
+
+    .site-header {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px 18px 22px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.5rem;
+      color: var(--muted);
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .site-header h1 {
+      margin: 0;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      text-align: center;
+    }
+
+    .top-nav,
+    .nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 20px auto 0;
+      text-align: center;
+    }
+
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 0.65rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: #fff;
+      color: #111;
+      text-decoration: none;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .nav-pill:hover,
+    .nav-pill.is-active {
+      background: #f3f4f6;
+    }
+
+    .work-layout {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 18px 60px;
+    }
+
+    .hero-card {
+      max-width: 760px;
+      margin: 0 auto 1.5rem;
+      padding: 0.95rem;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: #fff;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .hero-card img,
+    .work-hero {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      max-height: 760px;
+      height: auto;
+      object-fit: contain;
+      margin: 0 auto;
+      border-radius: 10px;
+    }
+
+    .work-meta {
+      display: block;
+      list-style: none !important;
+      max-width: 760px;
+      margin: 0 auto 1.5rem;
+      padding: 18px 20px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .work-meta li {
+      list-style: none !important;
+      margin: 0 0 0.45rem;
+      padding: 0 !important;
+      border: 0 !important;
+      text-align: center;
+      line-height: 1.45;
+    }
+
+    .work-meta li:last-child { margin-bottom: 0; }
+    .work-meta li::marker { content: ''; }
+
+    .back-link {
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .back-link a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 42px;
+      padding: 0.65rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: #111;
+      text-decoration: none;
+      background: #fff;
+    }
+
+    .back-link a:hover { background: #f9fafb; }
+  </style> <link href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/favicon.png" rel="icon" type="image/png">
 <style id="r4-navigation-style">
 .r4-site-nav,.r4-sequence{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:7px;text-align:center;margin:12px auto;max-width:100%;padding:0 4px;box-sizing:border-box;}
 .r4-site-nav .nav-pill,.r4-sequence .nav-pill{display:inline-flex;align-items:center;justify-content:center;min-height:36px;max-width:100%;box-sizing:border-box;border:1px solid #dadde2;border-radius:99px;padding:6px 10px;font:400 14px/1.4 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#111;background:#fff;text-decoration:none;white-space:normal;overflow-wrap:anywhere;text-align:center;}
@@ -40,7 +167,7 @@
 .year-grid>.year-card,.gallery-grid>*{flex:0 1 260px!important;width:260px!important;max-width:100%!important;min-width:0!important;margin:0!important;box-sizing:border-box!important;}
 @media(max-width:560px){.year-grid>.year-card,.gallery-grid>*{flex-basis:calc((100% - 12px)/2)!important;width:calc((100% - 12px)/2)!important;}.year-grid,.gallery-grid{gap:10px!important;}}
 .object-type-grid>.object-type-card{flex:0 1 250px;width:250px;max-width:100%;padding:0;overflow:hidden;text-decoration:none;color:inherit;}.object-type-card img,.r4-hero-pending{display:block;width:100%;height:180px;object-fit:contain;padding:8px;box-sizing:border-box;}.object-type-card h2{padding:8px;margin:0;font-weight:400;}.r4-hero-pending{display:flex;align-items:center;justify-content:center;background:#f6f7f8;color:#666;font-size:12px;}
-</style></head>
+</style><style id="toys-r6-shadow-free">*,*::before,*::after{box-shadow:none!important;text-shadow:none!important;}</style></head>
 <body>
 <header class="site-header">
 <nav aria-label="Site navigation" class="top-nav r4-site-nav">
@@ -50,33 +177,16 @@
 <a class="nav-pill r4-parent-top" href="../toys/art-toys-and-editions/mousezilla/index.html">Mousezilla</a>
 <a class="nav-pill" href="https://ronenglish-archive.github.io/ron-english-catalogue-raisonne/search/">Search Catalogue</a>
 </nav>
-<p>Ron English Catalogue Raisonné</p>
-<h1 class="site-title">Disguisedzilla</h1>
+<h1>Disguisedzilla</h1>
 </header>
-<main>
-<section class="work-layout">
-<div class="hero-card"><img alt="Disguisedzilla" src="../images/Vinyl-Toys/Disguisedzilla%20-%20DESIGNER%20TOY.jpeg"/></div>
-<div>
-<section class="meta-card">
-<div class="meta-list">
-<div><span>Category</span><strong>Art Toys &amp; Toy Editions</strong></div>
-<div><span>Manufacturer</span><strong>Blackbook Toy</strong></div>
-<div><span>Platform</span><strong>Mousezilla Platform</strong></div>
-<div><span>Size</span><strong>9" tall</strong></div>
-</div>
-</section>
-<section class="section-card">
-<h2>Notes</h2>
-<p>Catalogue entry created during cleanup of the Art Toys &amp; Toy Editions index. Additional publication, edition, and documentation details can be added as they are confirmed.</p>
-</section>
-</div>
-</section>
-<nav aria-label="Previous and next in Mousezilla" class="r4-sequence">
-<a class="nav-pill r4-prev" href="clear-neon-pk-mousezilla-984.html?gallery=toys%2Fart-toys-and-editions%2Fmousezilla%2Findex.html">Previous</a>
-<a class="nav-pill r4-next" href="gold-mousezilla-214.html?gallery=toys%2Fart-toys-and-editions%2Fmousezilla%2Findex.html">Next</a>
-</nav>
-</main>
-<script id="r4-gallery-context">(()=>{const map={"toys/art-toys-and-editions/mousezilla/index.html":{"name":"Mousezilla","parent":"../toys/art-toys-and-editions/mousezilla/index.html","previous":"clear-neon-pk-mousezilla-984.html?gallery=toys%2Fart-toys-and-editions%2Fmousezilla%2Findex.html","next":"gold-mousezilla-214.html?gallery=toys%2Fart-toys-and-editions%2Fmousezilla%2Findex.html"}},def="toys/art-toys-and-editions/mousezilla/index.html",g=new URL(document.baseURI).searchParams.get("gallery"),v=Object.prototype.hasOwnProperty.call(map,g)?map[g]:map[def],n=document.querySelector(".r4-sequence");for(const [k,c] of [["previous",".r4-prev"],["next",".r4-next"]]){const a=n.querySelector(c);a.hidden=!v[k];if(v[k])a.setAttribute("href",v[k]);else a.removeAttribute("href");}const parentTop=document.querySelector(".r4-parent-top");if(parentTop){parentTop.setAttribute("href",v.parent);parentTop.textContent=v.name;}n.setAttribute("aria-label","Previous and next in "+v.name);})();</script>
-<footer class="r4-standard-footer">Published via GitHub Pages<br/>for long-term public access.</footer>
-</body>
+<main class="work-layout">
+<figure class="hero-card">
+<a href="../images/Vinyl-Toys/Disguisedzilla%20-%20DESIGNER%20TOY.jpeg" rel="noopener noreferrer" target="_blank">
+<img alt="Disguisedzilla" class="work-hero" loading="lazy" src="../images/Vinyl-Toys/Disguisedzilla%20-%20DESIGNER%20TOY.jpeg">
+</a>
+</figure>
+<ul class="work-meta"><li><strong>Title:</strong> Disguisedzilla</li><li><strong>Manufacturer / maker:</strong> BlackBook Toy</li><li><strong>Sculptor:</strong> T9G</li><li><strong>Release date:</strong> December 28, 2018</li><li><strong>Medium:</strong> Soft vinyl</li><li><strong>Height:</strong> 23 cm (9 in)</li><li><strong>Notes:</strong> Produced in Japan; metallic polyurethane paint with hand-painted glove stripes. Manufacturer listing: ¥12,222.</li></ul><nav class="r4-sequence" aria-label="Previous and next in Mousezilla"><a class="nav-pill r4-prev" href="clear-neon-pk-mousezilla-984.html?gallery=toys%2Fart-toys-and-editions%2Fmousezilla%2Findex.html">Previous: Clear Neon PK Mousezilla</a><a class="nav-pill r4-next" href="gold-mousezilla-214.html?gallery=toys%2Fart-toys-and-editions%2Fmousezilla%2Findex.html">Next: Gold Mousezilla</a></nav></main>
+
+<footer class="r4-standard-footer">Published via GitHub Pages<br>for long-term public access.</footer>
+<script id="r4-gallery-context">(()=>{const map={"toys/art-toys-and-editions/mousezilla/index.html":{"name":"Mousezilla","parent":"../toys/art-toys-and-editions/mousezilla/index.html","previous":"clear-neon-pk-mousezilla-984.html?gallery=toys%2Fart-toys-and-editions%2Fmousezilla%2Findex.html","previousTitle":"Clear Neon PK Mousezilla","next":"gold-mousezilla-214.html?gallery=toys%2Fart-toys-and-editions%2Fmousezilla%2Findex.html","nextTitle":"Gold Mousezilla"}},def="toys/art-toys-and-editions/mousezilla/index.html",g=new URL(location.href).searchParams.get("gallery"),v=Object.prototype.hasOwnProperty.call(map,g)?map[g]:map[def],n=document.querySelector(".r4-sequence");for(const [k,c] of [["previous",".r4-prev"],["next",".r4-next"]]){const a=n.querySelector(c);a.hidden=!v[k];if(v[k]){a.setAttribute("href",v[k]);a.textContent=k[0].toUpperCase()+k.slice(1)+": "+v[k+"Title"];}else a.removeAttribute("href");}const parentTop=document.querySelector(".r4-parent-top");if(parentTop){parentTop.setAttribute("href",v.parent);parentTop.textContent=v.name;}n.setAttribute("aria-label","Previous and next in "+v.name);})();</script></body>
 </html>
